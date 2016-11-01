@@ -1,7 +1,7 @@
 Welcome to the DinningCashier-S.A.C wiki!
 
--Kenyi Simons Lopez Azaña
--Caleb Eliseo Higuiera Quispe
--Amilcar Caceres Huachaca
+-Kenyi Simons López Azaña
+-Caleb Eliseo Higuera Quispe
+-Amilcar Cáceres Huachaca
 -Sol Abigail Mamani Mamani
 -Salvador Gonzales Barrantes
